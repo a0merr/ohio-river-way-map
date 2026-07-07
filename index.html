@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ohio River Way &mdash; Verified Improvements Map (Milton &rarr; West Point)</title>
+  <meta name="description"
+        content="A corrections-and-additions overlay for the official Ohio River Way map, Milton to West Point, KY. CEEEM 2026 ground-truthing." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ohio River Way &mdash; Verified Improvements Map (Milton &rarr; West Point)" />
+  <meta property="og:description"
+        content="Ground-truthed corrections &amp; additions for the official Ohio River Way map: sites verified with stakeholders and in the field along the Milton &rarr; West Point, KY corridor." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128758;</text></svg>" />
+
+  <!-- Leaflet (vendored locally so the interface works offline; OSM tiles still need a connection) -->
+  <link rel="stylesheet" href="vendor/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+<div id="app">
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="topbar">
+    <div class="topbar-row">
+      <button type="button" id="panelToggle" class="icon-btn" aria-label="Toggle panel" title="Show / hide panel">&#9776;</button>
+      <div class="brand">
+        <h1>Ohio River Way <span class="brand-accent">&mdash; Verified Improvements</span></h1>
+        <p class="brand-sub">Milton &rarr; West Point, KY &middot; CEEEM 2026 ground-truthing overlay for paddletheohio.com</p>
+      </div>
+    </div>
+
+    <!-- "What changed" count-up summary: the headline deliverable -->
+    <div id="whatChanged" class="stat-strip" aria-label="What changed summary">
+      <button type="button" class="stat stat-keep"   data-rec="keep"   title="Verified accurate as-is"><span class="stat-num" data-count="0">0</span><span class="stat-lbl">Keep</span></button>
+      <button type="button" class="stat stat-update" data-rec="update" title="Verified, map needs a correction"><span class="stat-num" data-count="0">0</span><span class="stat-lbl">Update</span></button>
+      <button type="button" class="stat stat-add"    data-rec="add"    title="Verified new sites to add"><span class="stat-num" data-count="0">0</span><span class="stat-lbl">Add</span></button>
+      <button type="button" class="stat stat-remove" data-rec="remove" title="Verified as not belonging on a public-access map"><span class="stat-num" data-count="0">0</span><span class="stat-lbl">Remove</span></button>
+      <button type="button" class="stat stat-verify" data-rec="verify" title="Leads / awaiting confirmation"><span class="stat-num" data-count="0">0</span><span class="stat-lbl">Verify</span></button>
+      <div class="stat stat-resp" title="Stakeholders who responded (Contact Dashboard)"><span class="stat-num" data-count="0">0</span><span class="stat-lbl">stakeholders<br>responded</span></div>
+    </div>
+  </header>
+
+  <!-- ===================== BODY ===================== -->
+  <div id="body">
+
+    <!-- -------- SIDE PANEL -------- -->
+    <aside id="panel">
+
+      <!-- Search -->
+      <div class="panel-block">
+        <input id="search" type="search" placeholder="Search sites, towns, notes&hellip;" autocomplete="off"
+               aria-label="Search sites, towns, notes" />
+        <div id="filterStatus" class="muted small filter-status" aria-live="polite"></div>
+      </div>
+
+      <!-- Legend + recommendation filters (PRIMARY control) -->
+      <section class="panel-block">
+        <h2 class="panel-h">Verification status <span class="muted">(primary filter)</span></h2>
+        <ul id="recFilters" class="filter-list">
+          <li><label><input type="checkbox" class="rec-toggle" value="keep" checked>
+            <span class="pin-swatch sw-keep">&#10003;</span> Keep <span class="count" data-reccount="keep"></span>
+            <span class="legend-note">accurate as-is</span></label></li>
+          <li><label><input type="checkbox" class="rec-toggle" value="update" checked>
+            <span class="pin-swatch sw-update">&#9998;</span> Update <span class="count" data-reccount="update"></span>
+            <span class="legend-note">needs a correction</span></label></li>
+          <li><label><input type="checkbox" class="rec-toggle" value="add" checked>
+            <span class="pin-swatch sw-add">&#10133;</span> Add <span class="count" data-reccount="add"></span>
+            <span class="legend-note">missing from current map</span></label></li>
+          <li><label><input type="checkbox" class="rec-toggle" value="remove" checked>
+            <span class="pin-swatch sw-remove">&#10005;</span> Remove <span class="count" data-reccount="remove"></span>
+            <span class="legend-note">not public access</span></label></li>
+          <li><label><input type="checkbox" class="rec-toggle" value="verify" checked>
+            <span class="pin-swatch sw-verify">&#63;</span> Verify / awaiting <span class="count" data-reccount="verify"></span>
+            <span class="legend-note">lead or no reply yet</span></label></li>
+        </ul>
+        <div class="badge-legend">
+          <span class="mini">&#128178; paid</span>
+          <span class="mini">&#128274; private/restricted</span>
+          <span class="mini">&#128683; no river access</span>
+          <span class="mini">&#9940; closed</span>
+          <span class="mini">&#127381; opening soon</span>
+        </div>
+      </section>
+
+      <!-- Amenity filter (SECONDARY) -->
+      <section class="panel-block">
+        <h2 class="panel-h collapsible" data-target="amenityWrap">Amenity type <span class="chev">&#9662;</span></h2>
+        <div id="amenityWrap">
+          <div id="amenityFilters" class="chip-row"><!-- chips injected by app.js --></div>
+        </div>
+      </section>
+
+      <!-- Site list ordered upstream -> downstream -->
+      <section class="panel-block grow">
+        <h2 class="panel-h collapsible" data-target="siteListWrap">
+          Sites by river mile <span class="muted">(upstream &rarr; downstream)</span> <span class="chev">&#9662;</span>
+        </h2>
+        <div id="siteListWrap">
+          <ol id="siteList" class="site-list"><!-- injected --></ol>
+        </div>
+      </section>
+
+      <!-- About / scope -->
+      <section class="panel-block">
+        <h2 class="panel-h collapsible collapsed" data-target="aboutWrap">About this map <span class="chev">&#9662;</span></h2>
+        <div id="aboutWrap" class="hidden">
+          <p>This is <strong>not</strong> a clone of paddletheohio.com. It is a <strong>corrections &amp; additions
+            overlay</strong> for the official Ohio River Way map, scoped to the corridor from
+            <strong>Milton, KY</strong> (upstream, river mile&nbsp;~557) to <strong>West Point, KY</strong>
+            (downstream, ~RM&nbsp;630). The official map covers 981 miles (Pittsburgh&rarr;Cairo) with 8,000+ POIs;
+            ours is a focused ~73-mile slice that feeds verified corrections back to them.</p>
+          <p><strong>Upper reach:</strong> Milton&rarr;Westport (~RM&nbsp;557&ndash;571) is now <em>partly</em> covered &mdash;
+            <strong>Schamback Park, Westport</strong> is a verified public access &mdash; but most upstream pins are still
+            <em>awaiting contact</em> (Trimble Co. Judge, Oldham Parks, KY Fish &amp; Wildlife Westport ramp).</p>
+          <p class="muted small">University of Louisville CEEEM 2026 &middot; mentor Dr.&nbsp;David&nbsp;Wicks &middot;
+            partner Ohio River Way. Data from the latest tracker, contact-dashboard, and town-audit drops.</p>
+        </div>
+      </section>
+
+      <!-- Broader audit findings (from the town-by-town audit) -->
+      <section class="panel-block">
+        <h2 class="panel-h collapsible collapsed" data-target="auditWrap">
+          Broader audit findings <span class="count" id="auditCount"></span> <span class="chev">&#9662;</span>
+        </h2>
+        <div id="auditWrap" class="hidden">
+          <p class="muted small">Town-by-town amenity audit (Milton, Prospect, Glenview, Indian Hills, Louisville,
+            West Point). <span class="tag tag-add">add</span> = notable amenity not listed;
+            <span class="tag tag-update">update</span> = listed but flagged for updating. These are not yet
+            geocoded pins &mdash; they are the wider &ldquo;what&rsquo;s missing&rdquo; worklist.</p>
+          <div id="auditList"><!-- injected --></div>
+        </div>
+      </section>
+
+    </aside>
+
+    <!-- -------- MAP -------- -->
+    <main id="mapWrap">
+      <div id="map"></div>
+      <button type="button" id="resetView" class="map-btn" title="Fit the whole corridor">&#8634; Fit corridor</button>
+      <div id="tileNote" class="tile-note hidden">Map tiles need an internet connection &mdash; pins are still placed correctly.</div>
+    </main>
+
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <span>&copy; 2026 CEEEM &middot; University of Louisville &mdash; ground-truthing for
+      <strong>Ohio River Way</strong> (paddletheohio.com).</span>
+    <span class="muted">Approximate pins are flagged &ldquo;&#128205; GPS needs verification.&rdquo; Mentor: Dr. David Wicks.</span>
+  </footer>
+
+</div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

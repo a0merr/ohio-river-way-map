@@ -1,0 +1,1506 @@
+{
+  "meta": {
+    "title": "Ohio River Way - Verified Improvements Map",
+    "corridor": "Milton, KY (RM ~557) to West Point, KY (RM ~630)",
+    "project": "University of Louisville CEEEM 2026 - mentor Dr. David Wicks",
+    "partner": "Ohio River Way (paddletheohio.com)",
+    "generated": "from Ohio_River_Way_GroundTruthing_Tracker__Updated_July_2.xlsx + Ohio_River_Contact_Dashboard__Updated_July_7.xlsx + PaddleTheOhio_Audit_MiltontoWestPoint.xlsx",
+    "note": "A corrections-and-additions overlay for the official Ohio River Way map, scoped to our reach.",
+    "bounds": {
+      "north": 38.78,
+      "south": 37.93,
+      "east": -85.3,
+      "west": -86.02
+    },
+    "anchors": {
+      "Milton": [
+        38.715,
+        -85.376
+      ],
+      "Louisville": [
+        38.258,
+        -85.751
+      ],
+      "Falls of the Ohio": [
+        38.276,
+        -85.759
+      ],
+      "West Point": [
+        37.998,
+        -85.946
+      ]
+    }
+  },
+  "counts": {
+    "sites": 34,
+    "recommendation": {
+      "keep": 7,
+      "update": 4,
+      "add": 10,
+      "remove": 1,
+      "verify": 12
+    },
+    "stakeholdersResponded": 23,
+    "stakeholdersContacted": 41,
+    "stakeholdersTotal": 51
+  },
+  "sites": [
+    {
+      "id": "OR-01",
+      "name": "Milton riverfront / boat access",
+      "type": "access",
+      "rawType": "Boat ramp / access",
+      "bank": "KY",
+      "city": "Milton",
+      "county": "Trimble",
+      "approxRiverMile": 557,
+      "lat": 38.71295,
+      "lng": -85.38065,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "public_free",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": true,
+      "summary": "Milton riverfront boat ramp at the upstream end of the corridor.",
+      "improvement": "",
+      "hours": "",
+      "fees": "",
+      "access": "Corner of State Hwy 36 & Ferry St, MM 557.2. Audit: listed but needs updating.",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "John D. Ogburn Jr., Judge-Executive",
+        "org": "Trimble County Fiscal Court",
+        "phone": "502-255-7196",
+        "email": "john.ogburn@trimblecountyky.gov"
+      },
+      "sources": [
+        "Site DB OR-01",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-02",
+      "name": "Westport Park",
+      "type": "access",
+      "rawType": "Boat ramp / access",
+      "bank": "KY",
+      "city": "Westport",
+      "county": "Oldham",
+      "approxRiverMile": 571,
+      "lat": 38.4789,
+      "lng": -85.48051,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "public_free",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": true,
+      "summary": "State-managed Westport boat ramp (KY Fish & Wildlife).",
+      "improvement": "",
+      "hours": "",
+      "fees": "",
+      "access": "Westport, Oldham Co. Awaiting contact (KY Dept. of Fish & Wildlife).",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "David C. Baker (Fisheries Biologist, Trimble & Oldham)",
+        "org": "KY Dept. of Fish & Wildlife"
+      },
+      "sources": [
+        "Site DB OR-02",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-21",
+      "name": "Schamback Park (Westport)",
+      "type": "outfitter",
+      "rawType": "Boat ramp + paddler put-in",
+      "bank": "KY",
+      "city": "Westport",
+      "county": "Oldham",
+      "approxRiverMile": 571,
+      "lat": 38.47953,
+      "lng": -85.48117,
+      "coordPrecision": "geocoded",
+      "recommendation": "add",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "The only public Ohio River access in Oldham County - fills the upper-reach gap.",
+      "improvement": "Only public Ohio River access in Oldham Co. Boat launch + separate paddler put-in. Daily sunrise-10 PM; no overnight camping. On Lewis & Clark trail. (Judge Voegele; tourism: Kim Hydes, 6/2026)",
+      "hours": "Daily sunrise-10 PM; no overnight camping.",
+      "fees": "None.",
+      "access": "Boat launch + a separate paddler put-in. On the Lewis & Clark trail.",
+      "verifiedWith": "Judge David Voegele (tourism: Kim Hydes)",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Amanda Leach",
+        "org": "Oldham County Parks & Recreation",
+        "phone": "502-225-0655"
+      },
+      "sources": [
+        "Site DB OR-21",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-03",
+      "name": "Captain's Quarters Riverside (Harrods Creek)",
+      "type": "marina",
+      "rawType": "Marina / venue access",
+      "bank": "KY",
+      "city": "Prospect",
+      "county": "Jefferson",
+      "approxRiverMile": 584,
+      "lat": 38.32979,
+      "lng": -85.64277,
+      "coordPrecision": "geocoded",
+      "recommendation": "update",
+      "accessType": "paid",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Restaurant/marina with a controlled, paid kayak launch (not public).",
+      "improvement": "CONTROLLED/PAID access ramp, NOT public. Kayak launch $10 weekday / $15 weekend per kayak; seasonal storage $250 (rack + key fob, 24/7). Restaurant, bar, restrooms on site; visitors may watch from dock. Cox Park = only free ramp nearby. Lunch up-creek: Cunningham's & Harrods Creek Tavern. (A. Masterson, 6/2026)",
+      "hours": "Seasonal; restaurant, bar and restrooms on site.",
+      "fees": "Kayak launch $10 weekday / $15 weekend per kayak; seasonal storage $250 (rack + key fob, 24/7).",
+      "access": "CONTROLLED/PAID ramp - NOT public. Visitors may watch from the dock. Cox Park is the only free ramp nearby.",
+      "verifiedWith": "A. Masterson, Captain's Quarters Riverside",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Lauren Masterson, Events Director",
+        "org": "Captain's Quarters Riverside Grille",
+        "phone": "502-228-1651",
+        "email": "lauren@cqriverside.com"
+      },
+      "sources": [
+        "Site DB OR-03",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-04",
+      "name": "Creekside Landing Marina",
+      "type": "marina",
+      "rawType": "Marina",
+      "bank": "KY",
+      "city": "Harrods Creek",
+      "county": "Jefferson",
+      "approxRiverMile": 584,
+      "lat": 38.32954,
+      "lng": -85.63021,
+      "coordPrecision": "geocoded",
+      "recommendation": "remove",
+      "accessType": "private",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Private marina - members and boat storage only; not public access.",
+      "improvement": "PRIVATE facility - not open to public; do NOT list as public access. Annual launch-pass members + boat storage (incl. River City Paddlers); no transient kayak/powerboat spaces. (S. Rauh, 6/2026)",
+      "hours": "",
+      "fees": "",
+      "access": "PRIVATE - not open to the public. Annual launch-pass members + boat storage only (incl. River City Paddlers); no transient spaces. Do not list as public access.",
+      "verifiedWith": "Steve Rauh Jr.",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Steve Rauh Jr., President",
+        "org": "Creekside Landing Marina",
+        "phone": "502-228-7008",
+        "email": "steve.rauh007@gmail.com"
+      },
+      "sources": [
+        "Site DB OR-04",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-27",
+      "name": "Cunningham's Creekside",
+      "type": "access",
+      "rawType": "Possible put-in / dining",
+      "bank": "KY",
+      "city": "Harrods Creek",
+      "county": "",
+      "approxRiverMile": 584,
+      "lat": 38.33005,
+      "lng": -85.634,
+      "coordPrecision": "approx",
+      "recommendation": "verify",
+      "accessType": "unknown",
+      "operatingStatus": "unknown",
+      "verificationState": "lead_unverified",
+      "onCurrentMap": false,
+      "summary": "Possible Harrods Creek put-in and lunch stop.",
+      "improvement": "Possible put-in on Harrods Creek; also a lunch stop. Lead from K. Faurest - verify public access.",
+      "hours": "",
+      "fees": "",
+      "access": "Possible put-in on Harrods Creek + a lunch stop; verify public access. (lead via K. Faurest)",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": null,
+      "sources": [
+        "Site DB OR-27",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-32",
+      "name": "Charlestown State Park",
+      "type": "park",
+      "rawType": "State park / boat ramp",
+      "bank": "IN",
+      "city": "Charlestown",
+      "county": "Clark",
+      "approxRiverMile": 590,
+      "lat": 38.42957,
+      "lng": -85.63601,
+      "coordPrecision": "approx",
+      "recommendation": "add",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "Indiana state park with a public boat ramp on the Ohio - the upstream Indiana-side access point.",
+      "improvement": "Public-use BOAT RAMP on the Ohio; very large parking lot + seasonally available dock; ~1.5 mi downstream of the mouth of 14 Mile Creek. Hours 7 AM-11 PM. Entrance fee $7/IN-resident vehicle, $15/non-resident vehicle. (J. Beavin, IN DNR, 6/2026)",
+      "hours": "7 AM-11 PM.",
+      "fees": "Entrance fee $7/vehicle IN-resident, $15/vehicle non-resident.",
+      "access": "Public-use boat ramp on the Ohio with a very large parking lot and a seasonally available dock; ~1.5 mi downstream of the mouth of Fourteenmile Creek.",
+      "verifiedWith": "Jeremy Beavin, Indiana DNR",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Jeremy Beavin / Mike Richmer",
+        "org": "Charlestown State Park",
+        "phone": "812-256-5600",
+        "email": "JBeavin@dnr.in.gov"
+      },
+      "sources": [
+        "Site DB OR-32",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-05",
+      "name": "Carrie Gaulbert Cox Park",
+      "type": "park",
+      "rawType": "Park / ramp",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 595,
+      "lat": 38.2836,
+      "lng": -85.6925,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "public_free",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": false,
+      "summary": "Reported as the only free public boat ramp in the Harrods Creek / upriver area.",
+      "improvement": "Reported as the ONLY free public boat ramp in the Harrods Creek / upriver area (per Captain's Quarters & Juniper Beach). Managed by Louisville Metro Parks (M. King - out-of-office auto-reply, awaiting). Verify launch/access.",
+      "hours": "",
+      "fees": "",
+      "access": "Managed by Louisville Metro Parks (M. King out-of-office); awaiting confirmation of launch/access.",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "Michelle King, Exec. Director",
+        "org": "Louisville Metro Parks Admin",
+        "phone": "502-574-7275",
+        "email": "Michelle.King@louisvilleky.gov"
+      },
+      "sources": [
+        "Site DB OR-05",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-26",
+      "name": "Dreck Metal needs renamed to Nachand Canoe & Kayak",
+      "type": "outfitter",
+      "rawType": "Rental / put-in",
+      "bank": "KY",
+      "city": "Louisville (foot of I-265)",
+      "county": "",
+      "approxRiverMile": 595,
+      "lat": 38.3313,
+      "lng": -85.627,
+      "coordPrecision": "approx",
+      "recommendation": "verify",
+      "accessType": "paid",
+      "operatingStatus": "unknown",
+      "verificationState": "lead_unverified",
+      "onCurrentMap": false,
+      "summary": "Rental / small-fee put-in at the foot of the I-265 bridge.",
+      "improvement": "Foot of the I-265 bridge, Louisville side. Rental / small-fee put-in. Lead from K. Faurest - find contact & verify.",
+      "hours": "",
+      "fees": "Rental / small-fee put-in.",
+      "access": "Foot of the I-265 bridge, Louisville side. Strong add candidate; find contact & verify.",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": null,
+      "sources": [
+        "Site DB OR-26",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-23",
+      "name": "Juniper Beach Docks - Goose Creek Confluence",
+      "type": "marina",
+      "rawType": "Marina / fee launch",
+      "bank": "KY",
+      "city": "Harrods Creek area",
+      "county": "",
+      "approxRiverMile": 597,
+      "lat": 38.31662,
+      "lng": -85.64883,
+      "coordPrecision": "geocoded",
+      "recommendation": "add",
+      "accessType": "paid",
+      "operatingStatus": "seasonal",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "Seasonal marina with a fee launch open to non-members; fuel 24/7.",
+      "improvement": "MM 597 LDB. Seasonal boat park & marina; year-round fuel 24/7; fee launch OPEN TO NON-MEMBERS $10 weekday / $20 weekend per vehicle; reservations strongly encouraged (gate). Public: 502-586-2628, juniperbeachmarina.com. (M. Crutcher, 6/2026)",
+      "hours": "Seasonal marina; fuel available 24/7.",
+      "fees": "Fee launch open to non-members $10 weekday / $20 weekend per vehicle; reservations encouraged (gated).",
+      "access": "MM 597 LDB.",
+      "verifiedWith": "Marc Crutcher",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Marc Crutcher (owner)",
+        "org": "Juniper Beach Marina",
+        "phone": "502-586-2628",
+        "email": "docks@juniperbeachmarina.com"
+      },
+      "sources": [
+        "Site DB OR-23",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-06",
+      "name": "Louisville Water Tower",
+      "type": "interpretive",
+      "rawType": "Interpretive / landmark",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 600,
+      "lat": 38.28056,
+      "lng": -85.70111,
+      "coordPrecision": "geocoded",
+      "recommendation": "keep",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Historic riverfront landmark / interpretive site - the ornate Water Works pumping station and standpipe tower.",
+      "improvement": "ON-SITE (Jul 2026): historic Water Tower / Water Works confirmed on River Road, publicly visible; River Road parking nearby. Official hours/admission pending (Allison Anderson holding; supervisor out).",
+      "hours": "",
+      "fees": "",
+      "access": "Grounds open to the public on River Rd; interpretive landmark, not a paddlecraft launch. Verified in person 2026-07-01.",
+      "verifiedWith": "In-person site visit by Andrew Merritt and David Ruiz, University of Louisville CEEEM Program",
+      "verifiedDate": "2026-07-01",
+      "contact": {
+        "name": "Allison Anderson",
+        "org": "Louisville Water Tower",
+        "phone": "502-897-1481",
+        "email": "watertower@louisvillewater.com"
+      },
+      "sources": [
+        "Site DB OR-06",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-07",
+      "name": "Eva Bandman Park",
+      "type": "park",
+      "rawType": "Park / event venue",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 601,
+      "lat": 38.2664,
+      "lng": -85.7145,
+      "coordPrecision": "geocoded",
+      "recommendation": "keep",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Riverfront park and event / cyclocross venue.",
+      "improvement": "Louisville Metro Parks (M. King) contacted - out-of-office auto-reply; awaiting.",
+      "hours": "",
+      "fees": "",
+      "access": "Open public riverfront park on River Rd. Verified open in person 2026-07-01.",
+      "verifiedWith": "In-person site visit by Andrew Merritt and David Ruiz, University of Louisville CEEEM Program",
+      "verifiedDate": "2026-07-01",
+      "contact": {
+        "name": "Michelle King, Exec. Director",
+        "org": "Louisville Metro Parks Admin",
+        "phone": "502-574-7275",
+        "email": "Michelle.King@louisvilleky.gov"
+      },
+      "sources": [
+        "Site DB OR-07",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-08",
+      "name": "Community Boat House",
+      "type": "outfitter",
+      "rawType": "Paddle launch / outfitter",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 602,
+      "lat": 38.26417,
+      "lng": -85.73093,
+      "coordPrecision": "verified",
+      "recommendation": "keep",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Community boathouse and paddle-sports launch - canoe/kayak/rowing access on Beargrass Creek at the eastern end of Waterfront Park.",
+      "improvement": "ON-SITE (Jul 2026): G. Garvin Brown II Center / U of L Rowing confirmed at the Louisville Community Boathouse (1301 River Rd); floating docks + river access present; active rowing/paddling hub. Conditions on visit: high, muddy water with flood debris along docks - note for paddlers.",
+      "hours": "Community Boat Ramp open 6 AM - 11 PM.",
+      "fees": "",
+      "access": "1325 River Rd (Waterfront Park yellow lot). Public Community Boat Ramp + floating docks on Beargrass Creek, steps from the Ohio; paddlecraft launch/storage operated with River City Paddle Sports. Displays an Ohio River Way banner. Shares the waterfront with the U of L Rowing Center (OR-33) and a marina (OR-34). Verified in person 2026-07-01.",
+      "verifiedWith": "In-person site visit by Andrew Merritt and David Ruiz, University of Louisville CEEEM Program",
+      "verifiedDate": "2026-07-01",
+      "contact": {
+        "name": "Dr. David Wicks, Board Chair",
+        "org": "River City Paddle Sports",
+        "phone": "502-671-3595",
+        "email": "dwicks1@gmail.com"
+      },
+      "sources": [
+        "Site DB OR-08",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-09",
+      "name": "Waterfront Botanical Gardens",
+      "type": "garden",
+      "rawType": "Garden / riverfront",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 602,
+      "lat": 38.2579,
+      "lng": -85.7279,
+      "coordPrecision": "geocoded",
+      "recommendation": "keep",
+      "accessType": "no_river_access",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Riverfront botanical garden near Beargrass Creek; partners on guided Beargrass Creek canoe trips.",
+      "improvement": "Waterfront Botanical Gardens (P. Koester) contacted - awaiting reply.",
+      "hours": "",
+      "fees": "",
+      "access": "Open and operating, near the Community Boathouse. No direct paddlecraft launch here (Beargrass Creek canoe trips run via River City Paddle Sports). Verified in person 2026-07-01.",
+      "verifiedWith": "In-person site visit by Andrew Merritt and David Ruiz, University of Louisville CEEEM Program",
+      "verifiedDate": "2026-07-01",
+      "contact": {
+        "name": "Philip Koester, President & CEO",
+        "org": "Waterfront Botanical Gardens",
+        "phone": "502-276-5404",
+        "email": "info@waterfrontgardens.org"
+      },
+      "sources": [
+        "Site DB OR-09",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-33",
+      "name": "U of L Rowing - G. Garvin Brown III Center",
+      "type": "outfitter",
+      "rawType": "Rowing boathouse / paddle launch",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 602,
+      "lat": 38.26452,
+      "lng": -85.73018,
+      "coordPrecision": "approx",
+      "recommendation": "add",
+      "accessType": "restricted",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "University of Louisville rowing boathouse (G. Garvin Brown III Center) - launch-adjacent context beside the Community Boathouse.",
+      "improvement": "University of Louisville rowing boathouse at 1325 River Rd, beside the Community Boathouse (OR-08). Verified in person 2026-07-01.",
+      "hours": "",
+      "fees": "",
+      "access": "1325 River Rd, eastern Waterfront Park. Collegiate rowing facility (not a public paddlecraft launch); shares the waterfront with the Community Boathouse (OR-08) and a marina (OR-34). Verified in person 2026-07-01.",
+      "verifiedWith": "In-person site visit by Andrew Merritt and David Ruiz, University of Louisville CEEEM Program",
+      "verifiedDate": "2026-07-01",
+      "contact": null,
+      "sources": [
+        "Site DB OR-33",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-34",
+      "name": "Beargrass Creek marina & moorings",
+      "type": "marina",
+      "rawType": "Marina",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 602,
+      "lat": 38.26558,
+      "lng": -85.72892,
+      "coordPrecision": "approx",
+      "recommendation": "add",
+      "accessType": "private",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "Marina and mooring field on Beargrass Creek adjacent to the Community Boathouse (sailboats and powerboats).",
+      "improvement": "Marina / mooring field on Beargrass Creek beside the Community Boathouse (OR-08). Sailboats and powerboats. Verified in person 2026-07-01.",
+      "hours": "",
+      "fees": "",
+      "access": "On Beargrass Creek off River Rd, eastern Waterfront Park. Private moorings, not a public launch; launch-adjacent context for the Community Boathouse (OR-08). Verified in person 2026-07-01.",
+      "verifiedWith": "In-person site visit by Andrew Merritt and David Ruiz, University of Louisville CEEEM Program",
+      "verifiedDate": "2026-07-01",
+      "contact": null,
+      "sources": [
+        "Site DB OR-34",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-10",
+      "name": "Waterfront Park (downtown access)",
+      "type": "park",
+      "rawType": "Park / access",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 604,
+      "lat": 38.2648,
+      "lng": -85.7436,
+      "coordPrecision": "approx",
+      "recommendation": "keep",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Downtown Waterfront Park river access.",
+      "improvement": "ON-SITE (Jul 2026): downtown Waterfront Park / River Road access observed; docks present; muddy, high water with debris at time of visit.",
+      "hours": "Park open 6 AM - 11 PM.",
+      "fees": "",
+      "access": "Public Ohio River frontage within downtown Waterfront Park. Verified open in person 2026-07-01. (The staffed Community Boat Ramp is upstream at the Community Boathouse, OR-08.)",
+      "verifiedWith": "In-person site visit by Andrew Merritt and David Ruiz, University of Louisville CEEEM Program",
+      "verifiedDate": "2026-07-01",
+      "contact": null,
+      "sources": [
+        "Site DB OR-10",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-11",
+      "name": "Origin Park / River Heritage Conservancy",
+      "type": "park",
+      "rawType": "Park / conservation",
+      "bank": "IN",
+      "city": "Clarksville",
+      "county": "Clark",
+      "approxRiverMile": 604,
+      "lat": 38.28969,
+      "lng": -85.78234,
+      "coordPrecision": "approx",
+      "recommendation": "update",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Indiana-side conservation park; public access via Silver Creek.",
+      "improvement": "Open to public, dawn-dusk, no fees. Access via Silver Creek. CROGHAN LAUNCH (1803 Croghan St) CLOSED for 2025-flood remediation, no reopen date. New BLACKISTON MILL LAUNCH (3200 Blackiston Mill Rd) opening ~July 2026, ~4.5 mi up Silver Creek. (D. Schnurbusch, 6/29/26)",
+      "hours": "Dawn-dusk daily.",
+      "fees": "None.",
+      "access": "Open to the public; access via Silver Creek. (See Croghan Launch OR-24 = closed, Blackiston Mill OR-25 = opening soon.)",
+      "verifiedWith": "Dennis Schnurbusch II",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Dennis Schnurbusch II, CEO",
+        "org": "River Heritage Conservancy / Origin Park",
+        "phone": "812-463-3553",
+        "email": "dennis@riverheritageconservancy.org"
+      },
+      "sources": [
+        "Site DB OR-11",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-24",
+      "name": "Croghan Launch (Origin Park)",
+      "type": "access",
+      "rawType": "Launch",
+      "bank": "IN",
+      "city": "Clarksville",
+      "county": "Clark",
+      "approxRiverMile": 604,
+      "lat": 38.29061,
+      "lng": -85.78958,
+      "coordPrecision": "geocoded",
+      "recommendation": "update",
+      "accessType": "public_free",
+      "operatingStatus": "closed",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "Origin Park launch - temporarily closed for flood remediation.",
+      "improvement": "1803 Croghan St, Clarksville. CLOSED for 2025-flood remediation - no reopen date. If pinned on map, mark TEMPORARILY CLOSED. (Schnurbusch, 6/2026)",
+      "hours": "",
+      "fees": "",
+      "access": "1803 Croghan St, Clarksville IN. CLOSED for 2025-flood remediation, no reopen date - mark TEMPORARILY CLOSED.",
+      "verifiedWith": "Dennis Schnurbusch II",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Dennis Schnurbusch II, CEO",
+        "org": "River Heritage Conservancy / Origin Park",
+        "phone": "812-463-3553",
+        "email": "dennis@riverheritageconservancy.org"
+      },
+      "sources": [
+        "Site DB OR-24",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-25",
+      "name": "Blackiston Mill Launch (Origin Park)",
+      "type": "access",
+      "rawType": "Launch",
+      "bank": "IN",
+      "city": "Clarksville",
+      "county": "Clark",
+      "approxRiverMile": 604,
+      "lat": 38.33433,
+      "lng": -85.79473,
+      "coordPrecision": "approx",
+      "recommendation": "add",
+      "accessType": "public_free",
+      "operatingStatus": "opening_soon",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "New Silver Creek launch opening ~July 2026.",
+      "improvement": "3200 Blackiston Mill Rd, Clarksville. NEW Silver Creek launch ~4.5 mi up from the Ohio; expected to open ~July 2026. Follow up in 30 days. (Schnurbusch, 6/2026)",
+      "hours": "Expected to open ~July 2026.",
+      "fees": "",
+      "access": "3200 Blackiston Mill Rd, Clarksville IN. New Silver Creek launch ~4.5 mi up from the Ohio. Follow up in 30 days.",
+      "verifiedWith": "Dennis Schnurbusch II",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Dennis Schnurbusch II, CEO",
+        "org": "River Heritage Conservancy / Origin Park",
+        "phone": "812-463-3553",
+        "email": "dennis@riverheritageconservancy.org"
+      },
+      "sources": [
+        "Site DB OR-25",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-28",
+      "name": "George Rogers Clark Homestead and Boat Ramp",
+      "type": "access",
+      "rawType": "Boat ramp",
+      "bank": "IN",
+      "city": "Clarksville",
+      "county": "Clark",
+      "approxRiverMile": 604,
+      "lat": 38.28732,
+      "lng": -85.77769,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "restricted",
+      "operatingStatus": "closed",
+      "verificationState": "lead_unverified",
+      "onCurrentMap": true,
+      "summary": "Boat ramp reportedly closed long-term except emergencies - likely remove.",
+      "improvement": "Reportedly CLOSED long-term except emergencies (per K. Faurest); some may still use it. Verify before listing - may not belong on map.",
+      "hours": "",
+      "fees": "",
+      "access": "Reportedly CLOSED long-term except emergencies (per K. Faurest); verify before listing - likely remove.",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": null,
+      "sources": [
+        "Site DB OR-28",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-29",
+      "name": "PlayPort",
+      "type": "landmark",
+      "rawType": "Playground / family POI",
+      "bank": "KY",
+      "city": "Louisville (Waterfront)",
+      "county": "",
+      "approxRiverMile": 604,
+      "lat": 38.2621,
+      "lng": -85.7675,
+      "coordPrecision": "geocoded",
+      "recommendation": "add",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "lead_unverified",
+      "onCurrentMap": false,
+      "summary": "Waterways-themed family playground near Waterfront Park.",
+      "improvement": "1103 Rowan St, near Waterfront Park. Waterways-themed playground (collab incl. KY Science Center). Lead from KY Science Center - verify. (6/2026)",
+      "hours": "",
+      "fees": "",
+      "access": "1103 Rowan St, near Waterfront Park. Collaboration incl. KY Science Center.",
+      "verifiedWith": "Lead via KY Science Center (T. U'Sellis)",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Mike Norman, President & CEO",
+        "org": "Kentucky Science Center",
+        "phone": "502-560-7174",
+        "email": "michael.norman@kysciencecenter.org"
+      },
+      "sources": [
+        "Site DB OR-29",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-30",
+      "name": "Kentucky Science Center",
+      "type": "destination",
+      "rawType": "Destination (no river access)",
+      "bank": "KY",
+      "city": "Louisville downtown",
+      "county": "",
+      "approxRiverMile": 604,
+      "lat": 38.25765,
+      "lng": -85.76256,
+      "coordPrecision": "geocoded",
+      "recommendation": "add",
+      "accessType": "no_river_access",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "Museum Row destination a short walk from Waterfront Park - no paddlecraft access.",
+      "improvement": "727 W Main St (Museum Row), short walk to Waterfront Park. NO direct paddlecraft access. Open 7 days 9:30 AM-5 PM (holiday exceptions). Riverside parking 801 W Washington St $15/day. (T. U'Sellis, 6/2026)",
+      "hours": "Open 7 days 9:30 AM-5 PM (holiday exceptions).",
+      "fees": "Admission $24-$29 adult; riverside parking 801 W Washington St $15/day.",
+      "access": "727 W Main St (Museum Row); short walk to Waterfront Park. No direct paddlecraft access.",
+      "verifiedWith": "Taylor U'Sellis (KY Science Center)",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Mike Norman, President & CEO",
+        "org": "Kentucky Science Center",
+        "phone": "502-560-7174",
+        "email": "michael.norman@kysciencecenter.org"
+      },
+      "sources": [
+        "Site DB OR-30",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-31",
+      "name": "Howard Steamboat Museum",
+      "type": "destination",
+      "rawType": "Destination (no river access)",
+      "bank": "IN",
+      "city": "Jeffersonville",
+      "county": "Clark",
+      "approxRiverMile": 604,
+      "lat": 38.27826,
+      "lng": -85.72532,
+      "coordPrecision": "geocoded",
+      "recommendation": "add",
+      "accessType": "no_river_access",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "Steamboat museum in Jeffersonville - no paddlecraft access.",
+      "improvement": "1101 E Market St, Jeffersonville. Tue-Sat 10 AM-3 PM, Sun 12-3 PM (last tour 2:30). NO river access (shipyard between campus & river). Ample free parking. (T. Vasconcelos, 6/2026)",
+      "hours": "Tue-Sat 10 AM-3 PM, Sun 12-3 PM (last tour 2:30).",
+      "fees": "",
+      "access": "1101 E Market St, Jeffersonville IN. Shipyard sits between the campus and the river; free parking. No direct paddlecraft access.",
+      "verifiedWith": "Travis Vasconcelos",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Travis Vasconcelos, Director & Curator",
+        "org": "Howard Steamboat Museum",
+        "phone": "812-283-3728",
+        "email": "travis@howardsteamboatmuseum.org"
+      },
+      "sources": [
+        "Site DB OR-31",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-12",
+      "name": "Falls of the Ohio State Park",
+      "type": "interpretive",
+      "rawType": "State park / interpretive",
+      "bank": "IN",
+      "city": "Clarksville",
+      "county": "Clark",
+      "approxRiverMile": 605,
+      "lat": 38.2766,
+      "lng": -85.76351,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "public_free",
+      "operatingStatus": "unknown",
+      "verificationState": "lead_unverified",
+      "onCurrentMap": true,
+      "summary": "State park / interpretive center with a possible informal kayak put-in.",
+      "improvement": "Possible informal kayak put-in observed here (per K. Faurest) - verify if official/easy. Falls Foundation (A. Conrad-Hill) contacted; awaiting.",
+      "hours": "",
+      "fees": "",
+      "access": "Possible informal kayak put-in observed (per K. Faurest) - verify whether official.",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "Aimee Conrad-Hill, Exec. Director",
+        "org": "Falls of the Ohio Foundation",
+        "phone": "812-283-4999",
+        "email": "foundation@fallsoftheohio.org"
+      },
+      "sources": [
+        "Site DB OR-12",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-13",
+      "name": "Portland Museum / Portland Wharf",
+      "type": "museum",
+      "rawType": "Museum / riverfront",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 607,
+      "lat": 38.26934,
+      "lng": -85.78647,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "unknown",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": true,
+      "summary": "Neighborhood museum at the historic Portland wharf.",
+      "improvement": "Portland Museum (K. Delahanty) contacted - awaiting reply.",
+      "hours": "",
+      "fees": "",
+      "access": "",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "Katy Delahanty, Exec. Director",
+        "org": "Portland Museum",
+        "phone": "502-776-7678",
+        "email": "info@portlandky.org"
+      },
+      "sources": [
+        "Site DB OR-13",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-14",
+      "name": "Shawnee Park boat ramp",
+      "type": "park",
+      "rawType": "Park / ramp",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 610,
+      "lat": 38.2635,
+      "lng": -85.8307,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "public_free",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": true,
+      "summary": "Olmsted park with a riverfront boat ramp.",
+      "improvement": "Olmsted Parks (M. Grissom) contacted re: Shawnee/Chickasaw - awaiting.",
+      "hours": "",
+      "fees": "",
+      "access": "",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "Mary Grissom, President & CEO",
+        "org": "Olmsted Parks Conservancy",
+        "phone": "502-456-8125",
+        "email": "info@olmstedparks.org"
+      },
+      "sources": [
+        "Site DB OR-14",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-15",
+      "name": "Chickasaw Park",
+      "type": "park",
+      "rawType": "Park / riverfront",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 611,
+      "lat": 38.2423,
+      "lng": -85.8317,
+      "coordPrecision": "approx",
+      "recommendation": "verify",
+      "accessType": "public_free",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": true,
+      "summary": "Riverfront Olmsted park.",
+      "improvement": "Olmsted Parks (M. Grissom) contacted - awaiting.",
+      "hours": "",
+      "fees": "",
+      "access": "",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "Mary Grissom, President & CEO",
+        "org": "Olmsted Parks Conservancy",
+        "phone": "502-456-8125",
+        "email": "info@olmstedparks.org"
+      },
+      "sources": [
+        "Site DB OR-15",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-16",
+      "name": "Riverview Park and Boat Ramp",
+      "type": "park",
+      "rawType": "Park / ramp",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 617,
+      "lat": 38.1478,
+      "lng": -85.9031,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "public_free",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": true,
+      "summary": "Southwest Louisville park with a boat ramp.",
+      "improvement": "Louisville Metro Parks (M. King) contacted - awaiting.",
+      "hours": "",
+      "fees": "",
+      "access": "",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "Michelle King, Exec. Director",
+        "org": "Louisville Metro Parks Admin",
+        "phone": "502-574-7275",
+        "email": "Michelle.King@louisvilleky.gov"
+      },
+      "sources": [
+        "Site DB OR-16",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-17",
+      "name": "Riverside, the Farnsley-Moremen Landing",
+      "type": "historic",
+      "rawType": "Historic site / landing",
+      "bank": "KY",
+      "city": "Louisville",
+      "county": "Jefferson",
+      "approxRiverMile": 619,
+      "lat": 38.09778,
+      "lng": -85.8975,
+      "coordPrecision": "geocoded",
+      "recommendation": "verify",
+      "accessType": "unknown",
+      "operatingStatus": "unknown",
+      "verificationState": "awaiting",
+      "onCurrentMap": true,
+      "summary": "Historic 19th-century river landing and house museum.",
+      "improvement": "RESPONDED (P. Linn, Historic Site Mgr, cc M. King, 7/2026). NO safe river access for paddlers currently; old excursion dock unmaintained. Part of Louisville Parks & Rec; planning FUTURE river access. Reflect as HISTORIC DESTINATION, not a paddling access point, for now. Stay in touch re: future access.",
+      "hours": "",
+      "fees": "",
+      "access": "",
+      "verifiedWith": "",
+      "verifiedDate": "",
+      "contact": {
+        "name": "Patti Linn, Site Manager",
+        "org": "Riverside, the Farnsley-Moremen Landing",
+        "phone": "502-935-6809",
+        "email": "patti.linn@louisvilleky.gov"
+      },
+      "sources": [
+        "Site DB OR-17",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-18",
+      "name": "West Point riverfront / boat ramp",
+      "type": "access",
+      "rawType": "Boat ramp / access",
+      "bank": "KY",
+      "city": "West Point",
+      "county": "Hardin",
+      "approxRiverMile": 630,
+      "lat": 37.99912,
+      "lng": -85.93996,
+      "coordPrecision": "geocoded",
+      "recommendation": "update",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Open public Ohio River beach; the public boat ramp is actually on the Salt River.",
+      "improvement": "Riverfront Park = open public beach on the Ohio, 6 AM-10 PM daily, no restrooms/camping. Public boat ramp is on the SALT RIVER ~0.3 mi from the confluence, 24/7. Consider TWO pins (park + ramp); confirm map pin shows ramp on Salt R. (Mayor Ciresi, 6/2026) | Fort Duffield committee confirms the OHIO boat ramp is open; a NEW Salt River Road boat dock exists but is reached through private property (sometimes closed at night, no overnighting). Recommend listing the Ohio ramp as public access; hold the Salt River dock pending access. (B. Fortin, 6/2026) | UPDATE (B. Fortin, 7/2026): the Salt River boat ramp is CITY property (public). Earlier night closures were only Corps of Engineers repairs - not private access. Canoe rentals to be offered at the Salt River site soon.",
+      "hours": "Riverfront Park 6 AM-10 PM daily; Salt River boat ramp 24/7.",
+      "fees": "None.",
+      "access": "Riverfront Park = open public Ohio River beach (no restrooms/camping). The public boat ramp is on the SALT RIVER ~0.3 mi from the confluence, 24/7. Fort Duffield committee confirms the Ohio River ramp is OPEN and public; a separate NEW Salt River Road dock is reached through private property (sometimes closed at night, no overnighting) - list the Ohio ramp; hold the Salt River dock pending access. Consider TWO pins.",
+      "verifiedWith": "Mayor Ciresi; Bruce Fortin (Fort Duffield)",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Richard A. Ciresi, Mayor",
+        "org": "City of West Point",
+        "phone": "502-639-6616",
+        "email": "mayor@westpointky.org"
+      },
+      "sources": [
+        "Site DB OR-18",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-19",
+      "name": "Fort Duffield",
+      "type": "historic",
+      "rawType": "Historic park",
+      "bank": "KY",
+      "city": "West Point",
+      "county": "Hardin",
+      "approxRiverMile": 630,
+      "lat": 37.99306,
+      "lng": -85.94194,
+      "coordPrecision": "geocoded",
+      "recommendation": "keep",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Civil War fort with panoramic Ohio River views; Ohio River boat ramp is open.",
+      "improvement": "Open daylight-dusk; Fort Duffield Road access sunrise-10 PM, gated after hours. Ohio River boat ramp is OPEN. NEW boat dock on Salt River Road is reached through PRIVATE PROPERTY - sometimes closed at night, no overnighting (police patrolling). Trail rules at fortduffield.com; bike-vs-walk trail maps being updated. Day-of contacts: Bruce Fortin 502-333-8638; Vince Carman (nailhead455@gmail.com); Ernie Pack (erniepack13@gmail.com). (Bruce Fortin, 6/2026) | CORRECTION (B. Fortin, 7/2026): the Salt River boat ramp/dock is CITY property, NOT private; earlier closures were only Corps of Engineers repairs. Canoe rentals coming soon there.",
+      "hours": "Fort Duffield Road access sunrise-10 PM; gated after hours.",
+      "fees": "",
+      "access": "Ohio River boat ramp is OPEN. The new Salt River Road dock is reached through PRIVATE PROPERTY (sometimes closed at night, no overnighting, police patrol). Trail rules at fortduffield.com. Day-of contacts: Bruce Fortin 502-333-8638; Vince Carman (nailhead455@gmail.com); Ernie Pack (erniepack13@gmail.com).",
+      "verifiedWith": "Bruce Fortin, Fort Duffield Heritage Committee",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Bruce Fortin",
+        "org": "Fort Duffield Heritage Committee",
+        "phone": "502-333-8638",
+        "email": "fortduffield@gmail.com"
+      },
+      "sources": [
+        "Site DB OR-19",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-20",
+      "name": "Lewis & Clark Education and Research Center",
+      "type": "interpretive",
+      "rawType": "Interpretive center",
+      "bank": "KY",
+      "city": "West Point",
+      "county": "Hardin",
+      "approxRiverMile": 630,
+      "lat": 37.9972,
+      "lng": -85.95571,
+      "coordPrecision": "approx",
+      "recommendation": "keep",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": true,
+      "summary": "Lewis & Clark education and research center.",
+      "improvement": "OPEN Wed-Fri 10 AM-2 PM; Sat by appointment 502-639-6616; 209 N 13th St, West Point. (via Mayor Ciresi, 6/2026)",
+      "hours": "Wed-Fri 10 AM-2 PM; Sat by appointment (502-639-6616).",
+      "fees": "",
+      "access": "209 N 13th St, West Point.",
+      "verifiedWith": "Mayor Richard A. Ciresi",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Richard A. Ciresi, Mayor",
+        "org": "City of West Point",
+        "phone": "502-639-6616",
+        "email": "mayor@westpointky.org"
+      },
+      "sources": [
+        "Site DB OR-20",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    },
+    {
+      "id": "OR-22",
+      "name": "West Point History Museum",
+      "type": "museum",
+      "rawType": "Museum",
+      "bank": "KY",
+      "city": "West Point",
+      "county": "Hardin",
+      "approxRiverMile": 630,
+      "lat": 38.00039,
+      "lng": -85.94765,
+      "coordPrecision": "approx",
+      "recommendation": "add",
+      "accessType": "public_free",
+      "operatingStatus": "open",
+      "verificationState": "verified",
+      "onCurrentMap": false,
+      "summary": "West Point Kentucky History Museum.",
+      "improvement": "508 Elm St; Tue-Sat 9 AM-3 PM. Suggested addition by Mayor Ciresi. (6/2026)",
+      "hours": "Tue-Sat 9 AM-3 PM.",
+      "fees": "",
+      "access": "508 Elm St, West Point.",
+      "verifiedWith": "Mayor Richard A. Ciresi",
+      "verifiedDate": "2026-06",
+      "contact": {
+        "name": "Richard A. Ciresi, Mayor",
+        "org": "City of West Point",
+        "phone": "502-639-6616",
+        "email": "mayor@westpointky.org"
+      },
+      "sources": [
+        "Site DB OR-22",
+        "Outreach Log",
+        "Contact Dashboard"
+      ]
+    }
+  ],
+  "auditFindings": [
+    {
+      "town": "Milton",
+      "amenity": "Access Points",
+      "detail": "Milton Boat Ramp (corner of State Hwy 36 & Ferry St, MM 557.2)",
+      "kind": "update"
+    },
+    {
+      "town": "Milton",
+      "amenity": "Emergency Services",
+      "detail": "Trimble County Sheriff - 30 Hwy 42 E, Bedford, KY · (502) 255-7138\nMilton Fire & Rescue - 11556 Hwy 421 N · (502) 268-3016\nN/A - NOT LISTED ON WEBSITE",
+      "kind": "add"
+    },
+    {
+      "town": "Milton",
+      "amenity": "Tent Camping",
+      "detail": "McCoy's Camping & Rentals; River Park Campground",
+      "kind": "update"
+    },
+    {
+      "town": "Milton",
+      "amenity": "RV Parks",
+      "detail": "Coopers Creek Campground, Kenneth McCoy Mobile Home Park",
+      "kind": "update"
+    },
+    {
+      "town": "Milton",
+      "amenity": "Lodging",
+      "detail": "Richwood On the River Bed and Breakfast",
+      "kind": "update"
+    },
+    {
+      "town": "Milton",
+      "amenity": "Points of Interest",
+      "detail": "Milton City Park (1-mile pedestrian/bike path, baseball field, shelter houses, restrooms, playground)                        \nMilton Riverfront (historic Underground Railroad crossing point)                                     N/A - None above are listed",
+      "kind": "update"
+    },
+    {
+      "town": "Milton",
+      "amenity": "River Communities",
+      "detail": "Milton",
+      "kind": "update"
+    },
+    {
+      "town": "Milton",
+      "amenity": "Historical Sites",
+      "detail": "House Tim-M-27, House Tim-M-28; Milton Masonic Lodge & County General Store; Rowlett's Grocery; Ginn's Furniture Store; House at Moffett Cemetery Road; Page House; Page-Bell House",
+      "kind": "update"
+    },
+    {
+      "town": "Milton",
+      "amenity": "River Crossings",
+      "detail": "Milton-Madison Bridge (connects to Madison, Indiana)",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Access Points",
+      "detail": "Juniper Beach Docks - Goose Creek Confluence",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Marinas",
+      "detail": "Captain's Quarters Yacht Club, Limestone Marina, Louisville Sailing Club",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Emergency Services",
+      "detail": "Likely Jefferson County Sheriff",
+      "kind": "add"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Lodging",
+      "detail": "No dedicated lodging found in Prospect itself",
+      "kind": "add"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Restaurants",
+      "detail": "El Taco Macho stand, Papis Mex Grill and Bar, Dragon Café, Bearno's Little Sicily Pizza, Captain's Quarters Restaurant, Captain's Quarters Riverside Grille, Cunningham's Creekside(listed twice), Harrods Creek Tavern, The Pine Room",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Stores",
+      "detail": "Paradigm Yacht Sales, Dreck Metal, Country Garden Florist & Flower Delivery, Harrods Creek Jewelers, Butchers Best, Louisville Computer Repair, The UPS Store, Pink Tag",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Points of Interest",
+      "detail": "Garvin Brown Nature Reserve, Harrods Creek",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "River Communities",
+      "detail": "Prospect",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "Historical Sites",
+      "detail": "Fitzhugh House, Wilhoyte House, Barber-Barbour House, Allison-Barrickman House, Meriwether House, Jacob, Jefferson, School(listed twice), Trigg, James, House, Clore, James, House,Wolf Pen Branch Mill",
+      "kind": "update"
+    },
+    {
+      "town": "Prospect",
+      "amenity": "River Crossings",
+      "detail": "Lewis and Clark Bridge",
+      "kind": "update"
+    },
+    {
+      "town": "Glenview",
+      "amenity": "Access Points",
+      "detail": "Goose Creek Confluance",
+      "kind": "update"
+    },
+    {
+      "town": "Glenview",
+      "amenity": "River Communities",
+      "detail": "Glenview",
+      "kind": "update"
+    },
+    {
+      "town": "Glenview",
+      "amenity": "Historical Sites",
+      "detail": "Horner House, Edgewood",
+      "kind": "update"
+    },
+    {
+      "town": "Indian Hills",
+      "amenity": "Marinas",
+      "detail": "Carrie Gaulbert Cox Park",
+      "kind": "add"
+    },
+    {
+      "town": "Indian Hills",
+      "amenity": "Small Craft Facilities",
+      "detail": "Turner Boating Club, Louisville Boar Club",
+      "kind": "add"
+    },
+    {
+      "town": "Indian Hills",
+      "amenity": "River Communities",
+      "detail": "Indian Hills",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Access Points",
+      "detail": "Riverview park and boat ramp, Shawnee Park Boat Ramp, Shippingport Island Fishing Access, Louisville Waterfront Park, Eva Bandman Park & Cyclocross Venue, Cox Park - Sailboat Beach, Carrie Gaulbert Cox Park",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Marinas",
+      "detail": "Turner Boating Club, Louisville Boat Club, River Park Place Marina, Boat Docks - Louisville Waterfront Park,",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Dams",
+      "detail": "McAlpine Dam(list as unamed)",
+      "kind": "add"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Caution Areas",
+      "detail": "Mill Creek Electrical Plant, Rubbertown x2, L G and E Ohio Falls Generating Station, McAlpine Lock, Nugent Sand Company, River Metals Recycling,",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Locks",
+      "detail": "McAlpine Northbound Chamber; McAlpine Locks & Dam",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Emergency Services",
+      "detail": "Louisville Metro Police - River Patrol",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "RV Parks",
+      "detail": "Twin Oaks Mobile Home Park; Manor Isle Mobile Home & Extended-Stay RV Park; Mills Pointe Mobile Home Park; Logans Pointe Mobile Home Park",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Hipcamp",
+      "detail": "Camp Escape; Derby City Oasis (full hook-up, near Expo & Derby)",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Lodging",
+      "detail": "Frankfort Avenue Coach House, TownePlace Suites",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Restaurants",
+      "detail": "Over 200 - pull specific riverfront names from site",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Stores",
+      "detail": "Valero, Rachel's Creation Station, LLC, Derby City Security Service, Bluegrass Lawn & Garden, Inc., Crown Liquor, Biff's Gun World(I believe this place is closed), Smoke buddy, LIQUIDATION LOUI VAULT, Cryptic Ink Tattoo Studio, Thorntons, Goodwill, Priceless, Dixie Floral and gifts, Shirleys way deals, Tmobile, Harbor freight, meijer(most of theses are on dixie near valleystation, not many in louisville)",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Breweries / Winery",
+      "detail": "Michter's Fort Nelson Distillery; Old Forester Distillery; Rabbit Hole Distillery; Gallant Fox Brewing Company; Stitzel-Weller Distillery",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Points of Interest",
+      "detail": "K& I Railroad Bridge, Portland Wharf Park, sand island, lewis and clark island, Falls of the Ohio National Wildlife Conservation Area, Outer banks of the Falls of the Ohio, McAlpine Dam, The Louisville and Portland Canal, Overlook, - the Louisville Loop, Portland Museum, McAlpine Locks and Visitor Center, Shawnee Park, Chickasaw Park, Lake Dream Land ,Mill Creek Confluence, Kentucky Science Center, Muhammad Ali Center, Belvedere, Belle of Louisville, University of Louisville G. Garvin Brown III Rowing Center, Tow Head Island, Beargrass Creek Confluence, Louisville Water Tower Park, Knights of Columbus Boat Club,",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "River Communities",
+      "detail": "Portland (founded 1811); Shippingport; Butchertown; Shawnee; Waterfront Park area",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "Historical Sites",
+      "detail": "around 250 - pull specific names from site",
+      "kind": "update"
+    },
+    {
+      "town": "Louisville",
+      "amenity": "River Crossings",
+      "detail": "Second Street Bridge (Clark Memorial Bridge); I-65 Bridge (Abraham Lincoln Bridge); Big Four Bridge (pedestrian); I-64 Sherman Minton Bridge",
+      "kind": "update"
+    },
+    {
+      "town": "West Point",
+      "amenity": "Caution Areas",
+      "detail": "Fort Knox Boundary on the Salt River",
+      "kind": "update"
+    },
+    {
+      "town": "West Point",
+      "amenity": "Points of Interest",
+      "detail": "Salt River Confluence",
+      "kind": "update"
+    },
+    {
+      "town": "West Point",
+      "amenity": "Historical Sites",
+      "detail": "James Young House and Inn, West Point Hotel, Fort Duffield Park & Historic Site, Abraham Ditto House, Ditto-Prewitt House, Kentucky and Indiana Bank, Applegate - Fisher House.",
+      "kind": "update"
+    }
+  ]
+}
