@@ -43,9 +43,9 @@ window.ORW_DATA = {
       "remove": 1,
       "verify": 12
     },
-    "stakeholdersResponded": 23,
-    "stakeholdersContacted": 41,
-    "stakeholdersTotal": 51
+    "stakeholdersResponded": 28,
+    "stakeholdersContacted": 45,
+    "stakeholdersTotal": 53
   },
   "sites": [
     {
