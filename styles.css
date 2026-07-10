@@ -81,6 +81,7 @@ body {
 .stat-verify { border-bottom-color: var(--c-verify); }
 .stat-resp   { background: rgba(143,208,255,.18); cursor: default; border-bottom-color: #8fd0ff; }
 .stat-resp:hover { transform: none; }
+.data-asof   { margin: 6px 2px 0; font-size: .7rem; color: rgba(255,255,255,.72); }
 
 /* ============================ BODY ============================ */
 #body { flex: 1 1 auto; display: flex; min-height: 0; position: relative; }

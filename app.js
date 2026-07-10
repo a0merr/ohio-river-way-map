@@ -297,6 +297,21 @@
     });
   }
 
+  // freshness stamp under the counters - meta.dataAsOf is an ISO date, or
+  // absent on an undated build (then the stamp stays hidden). Split the parts
+  // by hand: new Date("YYYY-MM-DD") parses as UTC midnight, which would show
+  // the previous day to US viewers.
+  function renderAsOf() {
+    var iso = DATA.meta.dataAsOf, el = document.getElementById("dataAsOf");
+    if (!el || !iso) { return; }
+    var MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+                  "August", "September", "October", "November", "December"];
+    var p = String(iso).split("-");
+    var m = MONTHS[+p[1] - 1];
+    el.textContent = "Data as of " + (m ? m + " " + (+p[2]) + ", " + p[0] : iso);
+    el.classList.remove("hidden");
+  }
+
   function renderAmenityChips() {
     var present = {};
     DATA.sites.forEach(function (s) { present[s.type] = (present[s.type] || 0) + 1; });
@@ -521,6 +536,7 @@
       initMap();
       addMarkers();
       renderCounts();
+      renderAsOf();
       renderAmenityChips();
       renderSiteList();
       renderAudit();

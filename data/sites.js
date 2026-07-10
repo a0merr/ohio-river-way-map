@@ -8,6 +8,7 @@ window.ORW_DATA = {
     "project": "University of Louisville CEEEM 2026 - mentor Dr. David Wicks",
     "partner": "Ohio River Way (paddletheohio.com)",
     "generated": "from Ohio_River_Way_GroundTruthing_Tracker__Updated_July_2.xlsx + Ohio_River_Contact_Dashboard__Updated_July_7.xlsx + PaddleTheOhio_Audit_MiltontoWestPoint.xlsx",
+    "dataAsOf": "2026-07-10",
     "note": "A corrections-and-additions overlay for the official Ohio River Way map, scoped to our reach.",
     "bounds": {
       "north": 38.78,
