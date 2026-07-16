@@ -2,6 +2,8 @@
 
 **Live map:** https://a0merr.github.io/ohio-river-way-map/
 
+<img src="assets/qr-live-map.png" alt="QR code linking to the live map" width="160" height="160" />
+
 This repository holds only the **public site files** for the interactive
 corrections-and-additions map of the Ohio River corridor from **Milton, KY**
 (river mile ~557) to **West Point, KY** (~RM 630) — ground-truthing for the
