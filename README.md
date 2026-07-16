@@ -13,7 +13,15 @@ a curated overlay, and **every phone number and email address in the data
 must be on an explicit publish allowlist** before the build will write it.
 No stakeholder outreach records live here — just the map.
 
+**This map is a student ground-truthing audit, not the official Ohio River
+Way map.** It is a corrections-and-additions overlay produced by University
+of Louisville students; the official map lives at
+[paddletheohio.com](https://paddletheohio.com).
+
 *University of Louisville CEEEM 2026 · Andrew Merritt & David Ruiz · mentor
 Dr. David Wicks · partner Ohio River Way.*
+
+*This material is based upon work supported by the National Science
+Foundation under Award #2152282.*
 
 Map data © OpenStreetMap contributors · mapping by [Leaflet](https://leafletjs.com).
